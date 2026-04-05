@@ -1,0 +1,23 @@
+{
+  "Decision Tree": {
+    "accuracy": 0.586,
+    "precision": 0.64,
+    "recall": 0.702,
+    "f1": 0.67,
+    "roc_auc": 0.541
+  },
+  "Random Forest": {
+    "accuracy": 0.612,
+    "precision": 0.619,
+    "recall": 0.913,
+    "f1": 0.738,
+    "roc_auc": 0.618
+  },
+  "Gradient Boosting": {
+    "accuracy": 0.594,
+    "precision": 0.619,
+    "recall": 0.836,
+    "f1": 0.711,
+    "roc_auc": 0.6
+  }
+}
